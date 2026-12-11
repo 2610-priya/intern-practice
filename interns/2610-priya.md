@@ -7,4 +7,4 @@
 I want to learn HTML, CSS, JavaScript and React. I want to gain practical experience by building real-world projects and improve my problem-solving skills. 
 
 ## Something about me
-I love listening to music,baking and cooking.
+I love listening to music, baking and cooking.

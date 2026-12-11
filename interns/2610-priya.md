@@ -1,4 +1,4 @@
-# PRIYA DHARSHINI S 
+# priya dharshini s
 - Track:Frontend Web Development Intern
 - Internship starts:DECEMBER 2026
 - GitHub: @2610-priya

@@ -1,5 +1,4 @@
-# Your full name
-
+# PRIYA DHARSHINI.S 
 - Track:Frontend Web Development Intern
 - Internship starts:DECEMBER 2026
 - **GitHub: @priya 2610

@@ -1,7 +1,7 @@
 # PRIYA DHARSHINI.S 
 - Track:Frontend Web Development Intern
 - Internship starts:DECEMBER 2026
-- **GitHub: @priya 2610
+- GitHub: @2610-priya
 
 ## What I want to learn
 I want to learn HTML, CSS, JavaScript and React. I want to gain practical experience by building real-world projects and improve my problem-solving skills. 
